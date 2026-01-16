@@ -1,0 +1,33 @@
+{
+  "name": "items-shop",
+  "version": "1.0.0",
+  "description": "A modern, full-stack e-commerce application built with Next.js 16, Express.js, Tailwind CSS, and DaisyUI.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "server": "node server.js",
+    "dev:all": "node server.js & next dev"
+  },
+  "dependencies": {
+    "next": "16.1.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "express": "^5.2.1",
+    "cors": "^2.8.5",
+    "js-cookie": "^3.0.5",
+    "react-hot-toast": "^2.6.0",
+    "daisyui": "^5.5.14"
+  },
+  "devDependencies": {
+    "tailwindcss": "^4.1.18",
+    "postcss": "^8.5.6",
+    "autoprefixer": "^10.4.23",
+    "@tailwindcss/postcss": "^4.1.18",
+    "eslint": "^9",
+    "eslint-config-next": "16.1.1"
+  },
+  "browserslist": "> 1%"
+}
