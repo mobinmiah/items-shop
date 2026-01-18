@@ -1,9 +1,11 @@
 import Link from "next/link";
 import Image from "next/image";
 
+const API_URL = process.env.NEXT_PUBLIC_API_URL;
+
 async function getItems() {
   try {
-    const res = await fetch("http://localhost:5000/api/items", {
+    const res = await fetch(`${API_URL}/api/items`, {
       cache: "no-store",
     });
 

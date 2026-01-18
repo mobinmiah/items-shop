@@ -1,6 +1,4 @@
 @import "tailwindcss";
-@plugin "daisyui";
-@daisy-theme light;
 
 @theme {
   --font-sans: var(--font-geist-sans);
